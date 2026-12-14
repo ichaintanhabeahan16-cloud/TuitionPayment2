@@ -1,0 +1,30 @@
+{
+  "project_info": {
+
+    "project_number": "162732397835",
+    "project_id": "exam-74d8f",
+    "storage_bucket": "exam-74d8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162732397835:android:44add3e52aee57a9f37e0e",
+        "android_client_info": {
+          "package_name": "com.mobappdev.tuitionpayment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-d6b1AR1BDw4QXFzx9Wsax8oMPgzZhGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
